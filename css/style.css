@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+.login-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+.login-left {
+  width: 60%;
+  background: url('../assets/bg.png') no-repeat center/cover;
+  padding: 50px;
+  color: #0b3c8a;
+}
+
+.login-left h2 {
+  font-weight: 700;
+}
+
+.handshake img {
+  max-width: 420px;
+  margin-top: 40px;
+}
+
+.login-right {
+  width: 40%;
+  background: url('../assets/bg.png') no-repeat center/cover;
+
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-right h3 {
+  font-weight: 600;
+}
+
+.otp-input {
+  width: 48px;
+  height: 48px;
+  text-align: center;
+  font-size: 18px;
+}
+
+.stat-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.advisor-card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.advisor-card:hover {
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.logo {
+  height: 32px;
+}
+
+.card {
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.modal-content {
+  border-radius: 14px;
+}

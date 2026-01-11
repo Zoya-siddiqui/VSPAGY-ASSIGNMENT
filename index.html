@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login | VSPAGY</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="login-wrapper">
+  <div class="login-left">
+    <img src="assets/vspagy-logo.png" class="logo" />
+    <h2>Advisor Referral Program</h2>
+    <p>A program designed to empower you, your friends, and your family.</p>
+
+    <div class="handshake">
+      <img src="assets/img.png">
+    </div>
+  </div>
+
+  <div class="login-right">
+    <h3>Login</h3>
+    <p class="text-muted">Welcome back mate!</p>
+
+    <label>Your Mobile Number</label>
+    <input type="text" id="mobile" class="form-control" placeholder="+91 9999999999">
+
+    <small class="text-danger d-none" id="mobileError">
+      Enter valid 10 digit number
+    </small>
+
+    <button class="btn btn-primary w-100 mt-3" id="sendOtpBtn">
+      Send OTP
+    </button>
+  </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
